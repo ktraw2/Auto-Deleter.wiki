@@ -1,6 +1,6 @@
 This file specifies what directories on your hard drive should be checked for old files.  One directory per line.
 
-_Examples_
+_Examples:_
 
 On Windows:
 
