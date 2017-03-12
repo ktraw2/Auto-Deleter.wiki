@@ -1,7 +1,7 @@
 This file specifies how old files need to be before they are deleted.  The file is formatted as follows:
 
 Line 1: How old a file needs to be before deletion.
-Line 2: The units of time that the value of line 1 is measured in.  y = year(s), m = month(s), d = day(s), h = hour(s), m = minute(n), s = second(s)
+Line 2: The units of time that the value of line 1 is measured in.  y = year, m = month, d = day, h = hour, n = minute, s = second
 
 _Example:_
 
